@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm sela475</h1>
+<h1 align="center">Hi 👋, I'm HwnagSeoHyeon</h1>
 <h3 align="center">데이터 기반으로 문제를 해결하는 풀스택 개발자</h3>
 
 <p align="center">
@@ -12,7 +12,7 @@
 - 🔭 대표 프로젝트: **CardFit** — 소비 패턴 기반 AI 카드 추천 서비스
 - 🌱 관심 분야: 데이터 기반 추천 로직, 백엔드 API 설계, 프론트-백엔드 통합
 - 🛠️ 주로 사용하는 스택: Vue, Django, FastAPI, Python
-- 📫 연락처: [이메일/링크드인 링크로 교체]
+- 📫 연락처: sela475@naver.com
 
 ---
 
