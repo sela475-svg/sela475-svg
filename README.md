@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm HwnagSeoHyeon</h1>
+<h1 align="center">Hi 👋, I'm HwangSeoHyeon</h1>
 <h3 align="center">데이터 기반으로 문제를 해결하는 풀스택 개발자</h3>
 
 <p align="center">
@@ -7,11 +7,16 @@
 
 ---
 
+> 💡 **전자공학 전공 + 풀스택 개발** — 하드웨어의 동작 원리를 이해한 채로 소프트웨어를 설계하기 때문에,<br/>
+> 단순히 코드를 짜는 것을 넘어 **디바이스와 서비스를 함께 고려하는 개발**이 가능합니다.
+
 ### 🧑‍💻 About Me
 
+- ⚡ **전자공학 전공** — 회로/신호 처리부터 임베디드 시스템까지 하드웨어에 대한 이해를 바탕으로 개발합니다
+- 🔗 **하드웨어 ↔ 소프트웨어를 잇는 개발자** — 임베디드 환경에 강하고, 디바이스 레벨의 동작 원리를 이해한 채로 서비스 로직을 설계할 수 있어요
 - 🔭 대표 프로젝트: **CardFit** — 소비 패턴 기반 AI 카드 추천 서비스
-- 🌱 관심 분야: 데이터 기반 추천 로직, 백엔드 API 설계, 프론트-백엔드 통합
-- 🛠️ 주로 사용하는 스택: Vue, Django, FastAPI, Python
+- 🌱 관심 분야: 임베디드 시스템, IoT, 데이터 기반 추천 로직, 백엔드 API 설계
+- 🛠️ 주로 사용하는 스택: Vue, Django, FastAPI, Python, C/C++ (임베디드)
 - 📫 연락처: sela475@naver.com
 
 ---
@@ -30,6 +35,14 @@
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" />
   <img src="https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi" />
+</p>
+
+**Embedded / Hardware**
+<p>
+  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" />
+  <img src="https://img.shields.io/badge/Embedded_C-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
+  <img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white" />
+  <img src="https://img.shields.io/badge/Raspberry_Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white" />
 </p>
 
 **Database & Tools**
