@@ -93,7 +93,7 @@
 
 **기술 스택**: Raspberry Pi 5 · Jetson Orin Nano · Python · gpiozero · OpenCV · MQTT(mosquitto/AWS IoT Core) · LiveKit WebRTC · systemd · 3D Printing(FDM)
 
-[🔗 Repository](https://github.com/sela475-svg/orinca) &nbsp;·&nbsp; 📌 SSAFY 15기 자율주행 로봇 프로젝트 (팀 프로젝트 — 임베디드 파트 담당)
+[🔗 Repository](https://github.com/sela475-svg/orinca-embedded) &nbsp;·&nbsp; 📌 SSAFY 15기 자율주행 로봇 프로젝트 (팀 프로젝트 — 임베디드 파트 담당)
 
 ---
 
