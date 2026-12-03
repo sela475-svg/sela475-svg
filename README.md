@@ -62,6 +62,13 @@
 
 ## 🚀 대표 프로젝트
 
+| 프로젝트 | 분야 | 주요 기여 |
+| --- | --- | --- |
+| **오린카 (Orinca)** | 임베디드 · 로보틱스 | 로봇 하드웨어 조립, Raspberry Pi 주행 제어, 실시간 영상 송출 |
+| **CardFit** | 금융 · 풀스택 | 백엔드와 프론트엔드 개발에 참여 |
+| **AI 여행 짐 관리** | AI 활용 · 프론트엔드 | 여행 짐 인벤토리, 출국 규정 검사 화면, 귀가 전 점검 개선 |
+| **Geomate** | 에듀테크 · 백엔드 | 퀘스트 API, 앱 알림, 배포 시 비동기 작업 종료 처리 |
+
 ### 🦌 오린카(Orinca) — 야생동물 관측 자율주행 로봇
 
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -109,7 +116,27 @@
 - 🤖 AI 카드 추천: `net_benefit`(연간 절감액 − 연회비) 기준 최적 카드 랭킹 제공
 - 📁 CSV 업로드 자동 분석, 💬 커뮤니티(후기/질문 게시판), 🔐 JWT 기반 인증
 
-[🔗 Repository](https://github.com/Freather/cardfit) · [🌐 Frontend Demo](https://serene-scone-a916e5.netlify.app) · [⚙️ Backend](https://cardfit.onrender.com)
+[🔗 팀 저장소](https://github.com/Freather/cardfit) · [🌐 Frontend Demo](https://serene-scone-a916e5.netlify.app) · [⚙️ Backend](https://cardfit.onrender.com)
+
+---
+
+### 🧳 AI 여행 짐 관리
+
+여행에 챙길 물건을 정리하고, 출국 규정과 귀가 전 체크리스트를 확인하는 팀 프로젝트입니다.
+
+- **여행 짐 인벤토리**를 구성하고, 물건 목록을 즐겨찾기와 자주 담은 물건으로 나눴습니다.
+- **출국 규정 검사 화면**에서 판정에 따라 가방 이동 안내가 표시되는 조건을 개선했습니다.
+- **귀가 전 점검**과 물건 가져오기 목록에 배경을 제거한 물건 이미지가 표시되도록 수정했습니다.
+
+---
+
+### 📐 Geomate — 인터랙티브 기하 학습
+
+학생이 도형을 직접 돌리고, 접고, 자르고, 그리며 기하를 배우는 팀 프로젝트입니다.
+
+- **퀘스트 및 질문 API**를 개선해 담당 강사의 퀘스트 관리와 학생 질문 흐름을 지원했습니다.
+- **앱 알림함 조회·읽음 처리 API**를 추가하고, 퀘스트·피드백·질문·문제 생성 완료 이벤트를 알림에 연결했습니다.
+- **배포 시 AI 비동기 작업 종료 흐름**을 정리해 새 작업의 실행을 막고 진행 중인 작업에 종료 대기 시간을 적용했습니다.
 
 ---
 
