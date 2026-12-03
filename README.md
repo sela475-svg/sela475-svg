@@ -168,9 +168,11 @@
 
 <p align="center">
   <a href="https://github.com/sela475-svg#contribution-activity">
-    <img src="https://ghchart.rshah.org/D6A700/sela475-svg" width="100%" alt="sela475-svg의 노란색 GitHub 기여 달력" />
+    <img src="./contributions-yellow.svg" width="100%" alt="sela475-svg의 노란색 GitHub 기여 달력" />
   </a>
 </p>
+
+<sub>2026-12-03 기준 GitHub 기여 달력</sub>
 
 ---
 
