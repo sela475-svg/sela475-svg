@@ -1,8 +1,13 @@
-# Hi 👋, I'm HwangSeoHyeon
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:FFF3B0,100:FACC15&amp;height=190&amp;section=header&amp;text=Hwang%20Seo%20Hyeon&amp;fontSize=44&amp;fontColor=332600&amp;fontAlignY=37" alt="Hwang Seo Hyeon" />
+</p>
 
-### 하드웨어를 이해하고 소프트웨어를 설계하는 임베디드 개발자
+<h3 align="center">하드웨어를 이해하고 소프트웨어를 설계하는 임베디드 개발자</h3>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2F81F7&center=true&vCenter=true&width=440&lines=Embedded+Systems+Developer;Hardware+%2B+Software+Bridge;Robotics+%26+IoT+Builder;AI-powered+Service+Builder)](https://git.io/typing-svg)
+<p align="center">
+  <a href="#-대표-프로젝트"><img src="https://img.shields.io/badge/Portfolio-대표%20프로젝트-FDE68A?style=flat-square&amp;labelColor=332600&amp;color=FACC15" alt="대표 프로젝트" /></a>
+  <a href="mailto:sela475@naver.com"><img src="https://img.shields.io/badge/Email-Contact-FDE68A?style=flat-square&amp;logo=maildotru&amp;logoColor=332600&amp;labelColor=332600" alt="이메일" /></a>
+</p>
 
 ---
 
@@ -24,39 +29,39 @@
 
 **Embedded / Hardware**
 
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white)
-![Jetson](https://img.shields.io/badge/NVIDIA_Jetson-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![systemd](https://img.shields.io/badge/systemd-1A1A1A?style=for-the-badge&logo=linux&logoColor=white)
+![C](https://img.shields.io/badge/C-FACC15?style=for-the-badge&logo=c&logoColor=332600)
+![Python](https://img.shields.io/badge/Python-FACC15?style=for-the-badge&logo=python&logoColor=332600)
+![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-FACC15?style=for-the-badge&logo=raspberrypi&logoColor=332600)
+![Jetson](https://img.shields.io/badge/NVIDIA_Jetson-FACC15?style=for-the-badge&logo=nvidia&logoColor=332600)
+![Arduino](https://img.shields.io/badge/Arduino-FACC15?style=for-the-badge&logo=arduino&logoColor=332600)
+![Linux](https://img.shields.io/badge/Linux-FACC15?style=for-the-badge&logo=linux&logoColor=332600)
+![systemd](https://img.shields.io/badge/systemd-FACC15?style=for-the-badge&logo=linux&logoColor=332600)
 
 **Communication / Protocols**
 
-![MQTT](https://img.shields.io/badge/MQTT-660066?style=for-the-badge&logo=mqtt&logoColor=white)
-![WebRTC](https://img.shields.io/badge/WebRTC-333333?style=for-the-badge&logo=webrtc&logoColor=white)
-![AWS IoT](https://img.shields.io/badge/AWS_IoT_Core-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
+![MQTT](https://img.shields.io/badge/MQTT-FACC15?style=for-the-badge&logo=mqtt&logoColor=332600)
+![WebRTC](https://img.shields.io/badge/WebRTC-FACC15?style=for-the-badge&logo=webrtc&logoColor=332600)
+![AWS IoT](https://img.shields.io/badge/AWS_IoT_Core-FACC15?style=for-the-badge&logo=amazonaws&logoColor=332600)
 
 **Backend**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Python](https://img.shields.io/badge/Python-FACC15?style=for-the-badge&logo=python&logoColor=332600)
+![Django](https://img.shields.io/badge/Django-FACC15?style=for-the-badge&logo=django&logoColor=332600)
+![FastAPI](https://img.shields.io/badge/FastAPI-FACC15?style=for-the-badge&logo=fastapi)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-FACC15?style=for-the-badge&logo=springboot&logoColor=332600)
 
 **Frontend**
 
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white)
-![Nuxt](https://img.shields.io/badge/Nuxt-00DC82?style=for-the-badge&logo=nuxtdotjs&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Vue.js](https://img.shields.io/badge/Vue.js-FACC15?style=for-the-badge&logo=vuedotjs&logoColor=332600)
+![Nuxt](https://img.shields.io/badge/Nuxt-FACC15?style=for-the-badge&logo=nuxtdotjs&logoColor=332600)
+![JavaScript](https://img.shields.io/badge/JavaScript-FACC15?style=for-the-badge&logo=javascript&logoColor=332600)
 
 **Database & Tools**
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-FACC15?style=for-the-badge&logo=postgresql&logoColor=332600)
+![Git](https://img.shields.io/badge/Git-FACC15?style=for-the-badge&logo=git&logoColor=332600)
+![Jira](https://img.shields.io/badge/Jira-FACC15?style=for-the-badge&logo=jira&logoColor=332600)
+![Figma](https://img.shields.io/badge/Figma-FACC15?style=for-the-badge&logo=figma&logoColor=332600)
 
 ---
 
@@ -71,12 +76,12 @@
 
 ### 🦌 오린카(Orinca) — 야생동물 관측 자율주행 로봇
 
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi_5-A22846?style=flat-square&logo=raspberrypi&logoColor=white)
-![Jetson](https://img.shields.io/badge/-Jetson_Orin_Nano-76B900?style=flat-square&logo=nvidia&logoColor=white)
-![MQTT](https://img.shields.io/badge/-MQTT-660066?style=flat-square&logo=mqtt&logoColor=white)
-![WebRTC](https://img.shields.io/badge/-LiveKit_WebRTC-333333?style=flat-square&logo=webrtc&logoColor=white)
-![3D Printing](https://img.shields.io/badge/-3D_Printing-FF6B00?style=flat-square)
+![Python](https://img.shields.io/badge/-Python-FDE68A?style=flat-square&logo=python&logoColor=332600)
+![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi_5-FDE68A?style=flat-square&logo=raspberrypi&logoColor=332600)
+![Jetson](https://img.shields.io/badge/-Jetson_Orin_Nano-FDE68A?style=flat-square&logo=nvidia&logoColor=332600)
+![MQTT](https://img.shields.io/badge/-MQTT-FDE68A?style=flat-square&logo=mqtt&logoColor=332600)
+![WebRTC](https://img.shields.io/badge/-LiveKit_WebRTC-FDE68A?style=flat-square&logo=webrtc&logoColor=332600)
+![3D Printing](https://img.shields.io/badge/-3D_Printing-FDE68A?style=flat-square)
 
 **Jetson Orin Nano(AI 추론) + Raspberry Pi 5(하드웨어 제어)를 이원화한 자율주행 관측 로봇.**
 젯슨이 카메라 영상을 분석해 AprilTag와 관측 대상을 탐지하면, 라즈베리파이가 이를 받아 실제 주행·영상 송출·센서 제어를 수행하는 구조입니다.
@@ -106,9 +111,9 @@
 
 ### 💳 CardFit — AI 카드 추천 서비스
 
-![Vue.js](https://img.shields.io/badge/-Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
-![Django](https://img.shields.io/badge/-Django-092E20?style=flat-square&logo=django&logoColor=white)
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Vue.js](https://img.shields.io/badge/-Vue.js-FDE68A?style=flat-square&logo=vuedotjs&logoColor=332600)
+![Django](https://img.shields.io/badge/-Django-FDE68A?style=flat-square&logo=django&logoColor=332600)
+![Python](https://img.shields.io/badge/-Python-FDE68A?style=flat-square&logo=python&logoColor=332600)
 
 사용자의 소비 데이터(직접 입력 또는 카드 사용 내역 CSV 업로드)를 분석해 **연간 절감액이 가장 높은 신용/체크카드를 추천**해주는 풀스택 웹 서비스입니다.
 
@@ -122,7 +127,7 @@
 
 ### 🧳 AI 여행 짐 관리 (Checkmate)
 
-![React Native](https://img.shields.io/badge/React%20Native-087EA4?style=flat-square&logo=react&logoColor=white) ![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![TanStack Query](https://img.shields.io/badge/TanStack%20Query-D04444?style=flat-square&logo=reactquery&logoColor=white)
+![React Native](https://img.shields.io/badge/React%20Native-FDE68A?style=flat-square&logo=react&logoColor=332600) ![Expo](https://img.shields.io/badge/Expo-FDE68A?style=flat-square&logo=expo&logoColor=332600) ![TypeScript](https://img.shields.io/badge/TypeScript-FDE68A?style=flat-square&logo=typescript&logoColor=332600) ![TanStack Query](https://img.shields.io/badge/TanStack%20Query-FDE68A?style=flat-square&logo=reactquery&logoColor=332600)
 
 여행 짐을 등록하고 출국 규정과 귀가 전 체크리스트를 확인하는 모바일 앱입니다. 카메라로 물건을 등록하고, 저장한 물건을 여행별 짐 목록에 다시 담을 수 있습니다.
 
@@ -142,7 +147,7 @@
 
 🏆 **2026 SSAFY 15기 자율 프로젝트 우수상(1등) · SSAFY 프로젝트 전시발표회 입상**
 
-![Java 21](https://img.shields.io/badge/Java%2021-B85B19?style=flat-square&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![React Native](https://img.shields.io/badge/React%20Native-087EA4?style=flat-square&logo=react&logoColor=white)
+![Java 21](https://img.shields.io/badge/Java%2021-FDE68A?style=flat-square&logo=openjdk&logoColor=332600) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-FDE68A?style=flat-square&logo=springboot&logoColor=332600) ![FastAPI](https://img.shields.io/badge/FastAPI-FDE68A?style=flat-square&logo=fastapi&logoColor=332600) ![React Native](https://img.shields.io/badge/React%20Native-FDE68A?style=flat-square&logo=react&logoColor=332600)
 
 학생이 도형을 직접 돌리고, 접고, 자르고, 그리며 기하를 배우는 서비스입니다. 학생·선생님용 태블릿 앱과 관리자 웹이 Spring Boot API를 사용하고, 사진 해석과 기하 계산은 Python 내부 서비스가 담당합니다.
 
@@ -159,8 +164,18 @@
 
 ---
 
+## 🌱 GitHub 잔디
+
+<p align="center">
+  <a href="https://github.com/sela475-svg#contribution-activity">
+    <img src="https://ghchart.rshah.org/D6A700/sela475-svg" width="100%" alt="sela475-svg의 노란색 GitHub 기여 달력" />
+  </a>
+</p>
+
+---
+
 ### 📫 Connect with me
 
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sela475@naver.com)
+[![Email](https://img.shields.io/badge/Email-FACC15?style=for-the-badge&logo=gmail&logoColor=332600)](mailto:sela475@naver.com)
 
 *⭐️ 이 프로필이 마음에 드셨다면 star 부탁드려요!*
