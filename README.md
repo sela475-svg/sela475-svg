@@ -116,7 +116,7 @@
 - 🤖 AI 카드 추천: `net_benefit`(연간 절감액 − 연회비) 기준 최적 카드 랭킹 제공
 - 📁 CSV 업로드 자동 분석, 💬 커뮤니티(후기/질문 게시판), 🔐 JWT 기반 인증
 
-[🔗 팀 저장소](https://github.com/Freather/cardfit) · [🌐 Frontend Demo](https://serene-scone-a916e5.netlify.app) · [⚙️ Backend](https://cardfit.onrender.com)
+[🔗 팀 저장소](https://github.com/Freather/cardfit) · [GitHub 미러 · 비공개](https://github.com/sela475-svg/pjt_card) · [🌐 Frontend Demo](https://serene-scone-a916e5.netlify.app) · [⚙️ Backend](https://cardfit.onrender.com)
 
 ---
 
@@ -134,9 +134,13 @@
 
 **기술 스택** · React Native · Expo · Expo Router · TypeScript · TanStack Query · Zustand · NativeWind
 
+[🔗 GitHub 저장소 · 비공개](https://github.com/sela475-svg/S15P21D102)
+
 ---
 
 ### 📐 Geomate — 인터랙티브 기하 학습
+
+🏆 **2026 SSAFY 15기 자율 프로젝트 우수상(1등) · SSAFY 프로젝트 전시발표회 입상**
 
 ![Java 21](https://img.shields.io/badge/Java%2021-B85B19?style=flat-square&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![React Native](https://img.shields.io/badge/React%20Native-087EA4?style=flat-square&logo=react&logoColor=white)
 
@@ -150,6 +154,8 @@
 - **서비스 운영 API** · 이용약관과 개인정보 처리방침 조회 API를 추가하고, 본인 신고 내역의 목록·상세 조회를 구현했습니다.
 
 **기술 스택** · 백엔드 Java 21 · Spring Boot / 앱 Expo · React Native / 관리자 웹 React · Vite / 내부 서비스 Python · FastAPI / 기하 엔진 TypeScript · Python
+
+[🔗 GitHub 저장소 · 비공개](https://github.com/sela475-svg/S15P31D103) · [수상 이력 출처](https://hj0543.github.io/projects/geomate/#결과와-검증-범위)
 
 ---
 
