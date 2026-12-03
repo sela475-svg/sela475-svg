@@ -120,23 +120,36 @@
 
 ---
 
-### 🧳 AI 여행 짐 관리
+### 🧳 AI 여행 짐 관리 (Checkmate)
 
-여행에 챙길 물건을 정리하고, 출국 규정과 귀가 전 체크리스트를 확인하는 팀 프로젝트입니다.
+![React Native](https://img.shields.io/badge/React%20Native-087EA4?style=flat-square&logo=react&logoColor=white) ![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![TanStack Query](https://img.shields.io/badge/TanStack%20Query-D04444?style=flat-square&logo=reactquery&logoColor=white)
 
-- **여행 짐 인벤토리**를 구성하고, 물건 목록을 즐겨찾기와 자주 담은 물건으로 나눴습니다.
-- **출국 규정 검사 화면**에서 판정에 따라 가방 이동 안내가 표시되는 조건을 개선했습니다.
-- **귀가 전 점검**과 물건 가져오기 목록에 배경을 제거한 물건 이미지가 표시되도록 수정했습니다.
+여행 짐을 등록하고 출국 규정과 귀가 전 체크리스트를 확인하는 모바일 앱입니다. 카메라로 물건을 등록하고, 저장한 물건을 여행별 짐 목록에 다시 담을 수 있습니다.
+
+**담당** · 모바일 프론트엔드 개발. 물건 등록부터 여행 기록, 귀가 전 점검까지 이어지는 화면과 데이터 흐름을 개선했습니다.
+
+- **물건 인벤토리** · 내 물건을 즐겨찾기와 자주 담은 물건으로 나누고, 카메라 등록 버튼을 화면 하단에 배치했습니다. 여행 상세 기록에도 인벤토리 형태로 담은 물건을 표시했습니다.
+- **출국 규정 검사** · 검사에서 ‘주의’로 판정된 물건에는 가방 이동을 제안하지 않도록 표시 조건을 수정하고, 반입 규정 화면을 개선했습니다.
+- **이미지 표시와 저장** · 귀가 전 점검과 내 물건 가져오기 목록에 배경을 제거한 물건 이미지를 표시했습니다. 여행 표지 사진을 서버에 올려 목록과 상세 화면에서 모두 볼 수 있도록 수정했습니다.
+
+**기술 스택** · React Native · Expo · Expo Router · TypeScript · TanStack Query · Zustand · NativeWind
 
 ---
 
 ### 📐 Geomate — 인터랙티브 기하 학습
 
-학생이 도형을 직접 돌리고, 접고, 자르고, 그리며 기하를 배우는 팀 프로젝트입니다.
+![Java 21](https://img.shields.io/badge/Java%2021-B85B19?style=flat-square&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![React Native](https://img.shields.io/badge/React%20Native-087EA4?style=flat-square&logo=react&logoColor=white)
 
-- **퀘스트 및 질문 API**를 개선해 담당 강사의 퀘스트 관리와 학생 질문 흐름을 지원했습니다.
-- **앱 알림함 조회·읽음 처리 API**를 추가하고, 퀘스트·피드백·질문·문제 생성 완료 이벤트를 알림에 연결했습니다.
-- **배포 시 AI 비동기 작업 종료 흐름**을 정리해 새 작업의 실행을 막고 진행 중인 작업에 종료 대기 시간을 적용했습니다.
+학생이 도형을 직접 돌리고, 접고, 자르고, 그리며 기하를 배우는 서비스입니다. 학생·선생님용 태블릿 앱과 관리자 웹이 Spring Boot API를 사용하고, 사진 해석과 기하 계산은 Python 내부 서비스가 담당합니다.
+
+**담당** · Spring Boot 백엔드 개발. 퀘스트, 질문, 앱 알림 API와 배포 중 AI 비동기 작업의 종료 흐름을 맡았습니다.
+
+- **퀘스트·질문 API** · 담당 강사가 퀘스트를 삭제하는 API를 추가하고, 학생이 기존 퀘스트와 새 퀘스트에서 질문할 수 있도록 수정했습니다. 클래스별 답변 대기 질문 집계와 답변 완료 목록 조회도 개선했습니다.
+- **앱 알림** · 알림함 조회와 읽음 처리 API를 추가했습니다. 퀘스트·피드백·질문·문제 생성 완료 이벤트를 알림에 연결하고, 문제 완료 알림의 트랜잭션을 분리했습니다.
+- **배포 중 비동기 작업 처리** · 종료 단계에서는 새 AI 작업을 받지 않고, 이미 시작한 작업에는 최대 20초의 종료 대기 시간을 두도록 수정했습니다.
+- **서비스 운영 API** · 이용약관과 개인정보 처리방침 조회 API를 추가하고, 본인 신고 내역의 목록·상세 조회를 구현했습니다.
+
+**기술 스택** · 백엔드 Java 21 · Spring Boot / 앱 Expo · React Native / 관리자 웹 React · Vite / 내부 서비스 Python · FastAPI / 기하 엔진 TypeScript · Python
 
 ---
 
