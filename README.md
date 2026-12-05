@@ -139,7 +139,7 @@
 
 **기술 스택** · React Native · Expo · Expo Router · TypeScript · TanStack Query · Zustand · NativeWind
 
-[🔗 GitHub 저장소 · 비공개](https://github.com/sela475-svg/S15P21D102)
+[🔗 CheckMate 프로젝트 소개](https://github.com/sela475-svg/checkmate)
 
 ---
 
