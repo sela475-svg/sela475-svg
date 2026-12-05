@@ -121,7 +121,7 @@
 - 🤖 AI 카드 추천: `net_benefit`(연간 절감액 − 연회비) 기준 최적 카드 랭킹 제공
 - 📁 CSV 업로드 자동 분석, 💬 커뮤니티(후기/질문 게시판), 🔐 JWT 기반 인증
 
-[🔗 팀 저장소](https://github.com/Freather/cardfit) · [GitHub 미러 · 비공개](https://github.com/sela475-svg/pjt_card) · [🌐 Frontend Demo](https://serene-scone-a916e5.netlify.app) · [⚙️ Backend](https://cardfit.onrender.com)
+[🔗 팀 저장소](https://github.com/Freather/cardfit) · [🔗 CardFit 프로젝트 소개](https://github.com/sela475-svg/cardfit) · [🌐 Frontend Demo](https://serene-scone-a916e5.netlify.app) · [⚙️ Backend](https://cardfit.onrender.com)
 
 ---
 
@@ -160,7 +160,7 @@
 
 **기술 스택** · 백엔드 Java 21 · Spring Boot / 앱 Expo · React Native / 관리자 웹 React · Vite / 내부 서비스 Python · FastAPI / 기하 엔진 TypeScript · Python
 
-[🔗 GitHub 저장소 · 비공개](https://github.com/sela475-svg/S15P31D103) · [수상 이력 출처](https://hj0543.github.io/projects/geomate/#결과와-검증-범위)
+[🔗 GeoMate 프로젝트 소개](https://github.com/sela475-svg/geomate) · [수상 이력 출처](https://hj0543.github.io/projects/geomate/#결과와-검증-범위)
 
 ---
 
