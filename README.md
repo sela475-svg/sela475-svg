@@ -181,3 +181,5 @@
 [![Email](https://img.shields.io/badge/Email-FACC15?style=for-the-badge&logo=gmail&logoColor=332600)](mailto:sela475@naver.com)
 
 *⭐️ 이 프로필이 마음에 드셨다면 star 부탁드려요!*
+
+<sub>마지막 프로필 점검 · 2026-12-10</sub>
